@@ -19,7 +19,7 @@ PrivateDevices=yes
 PrivateIPC=yes
 # Blocks access to /home which may hold ccaches, also breaks euid mappings
 PrivateUsers=no
-# For now, read-writeable ccaches in /tmp, /root, /home and /run/user are
+# For now, read-writeable ccaches in /tmp, /root, /home and /run are
 # allowed, if you know that no such ccaches are used on your system, you might
 # want to override these defaults with a drop-in (see man systemd.unit(5))
 # like this (stored in e.g. /etc/systemd/system/gssproxy.d/override.conf):
@@ -29,7 +29,7 @@ PrivateUsers=no
 #   ReadWritePaths=
 PrivateTmp=no
 ProtectHome=no
-ReadWritePaths=/root /home /run/user
+ReadWritePaths=/root /home /run
 # Blocks propagation of hostname on change but when using a keytab, we want to
 # see hostname changes as the server will want to respond only for that name
 ProtectHostname=no
